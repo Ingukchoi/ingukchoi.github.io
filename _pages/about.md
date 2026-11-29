@@ -92,13 +92,13 @@ latest_posts:
 
 ## Academic Activities
 
-- **Reviewer:**
+- **Reviewing Service**
   - Neural Information Processing Systems (NeurIPS 2026)
   - IEEE Transactions on Industrial Informatics (IEEE TII) 
-- **Invited Talks:**
-  - Ajou University (2024.05, In-person)
-  - KTH Royal Institute of Technology (2025.06, In-person)
-  - University of Auckland (2026.06, In-person)
+- **Invited Talks**
+  - Ajou University (May 2024, In Person)
+  - KTH Royal Institute of Technology (June 2025, In Person)
+  - University of Auckland (June 2026, In Person)
 
 ## 🔥 News
 
