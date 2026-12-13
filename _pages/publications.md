@@ -173,7 +173,6 @@ nav_order: 1
       <div class="pub-title">A Generalizable DRL Scheduler for the Job Shop Scheduling Problem with AGVs</div>
       <div class="pub-authors">Sihyun Lee, <span class="me">Inguk Choi</span>, and Hyun-Jung Kim</div>
       <div class="pub-venue">Asia-Pacific Industrial Engineering and Management Systems Conference (APIEMS), Busan, Korea, 2026.</div>
-      <div class="pub-links"><span class="pub-tag">Accepted</span></div>
     </div>
   </div>
   <div class="pub">
@@ -183,7 +182,6 @@ nav_order: 1
       <div class="pub-authors">Jimin Park, <span class="me">Inguk Choi</span>, Sanghyun Joo, Yongjae Kim, G. Oh, Y. Song, and Hyun-Jung Kim</div>
       <div class="pub-venue">Winter Simulation Conference (WSC), Glasgow, Scotland, 2026.</div>
       <div class="pub-note">Collaboration with Samsung Electronics</div>
-      <div class="pub-links"><span class="pub-tag">Accepted</span></div>
     </div>
   </div>
   <div class="pub">
