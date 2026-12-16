@@ -23,6 +23,15 @@ nav_order: 1
   .pub-left { padding-top: 0.15rem; }
   .badge { display: block; text-align: center; background: var(--global-theme-color); color: #fff !important; font-weight: 700; font-size: 0.85rem; padding: 0.25rem 0.4rem; border-radius: 5px; box-shadow: 0 2px 6px rgba(0,0,0,0.15); }
   .badge.review { font-size: 0.8rem; }
+
+  /* 종류별 배지 색상 */
+  .badge.journal  { background: #1f6feb; }  /* 저널 */
+  .badge.conf     { background: #8250df; }  /* AI/ML 학회 */
+  .badge.talk     { background: #1a7f37; }  /* 국제 발표 */
+  .badge.domestic { background: #0e8a7e; }  /* 국내 발표 */
+  .badge.review   { background: #d4a017; }  /* Under Review */
+  .badge.prep     { background: #8c959f; }  /* In Preparation */
+
   .pub-title { font-weight: 600; font-size: 1.05rem; line-height: 1.45; }
   .pub-authors, .pub-venue, .pub-note { margin-top: 0.2rem; }
   .pub-authors .me { font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
@@ -48,14 +57,14 @@ nav_order: 1
 
 <h2 class="pub-h2">Working Papers</h2>
   <div class="pub">
-    <div class="pub-left"><span class="badge review">In Preparation</span></div>
+    <div class="pub-left"><span class="badge review prep">In Preparation</span></div>
     <div class="pub-right">
       <div class="pub-title">Display Fab Scheduling under Reticle and Queue-Time Constraints via Graph-Based Learning</div>
       <div class="pub-authors">Sang-Hyun Cho, <span class="me">Inguk Choi</span>, Boyoon Choi, Sehwan Kim, and Hyun-Jung Kim</div>
     </div>
   </div>
   <div class="pub">
-    <div class="pub-left"><span class="badge review">In Preparation</span></div>
+    <div class="pub-left"><span class="badge review prep">In Preparation</span></div>
     <div class="pub-right">
       <div class="pub-title">Towards Foundation Models for Scheduling Problems</div>
       <div class="pub-authors"><span class="me">Inguk Choi</span> and Hyun-Jung Kim</div>
@@ -92,7 +101,7 @@ nav_order: 1
 <h2 class="pub-h2">Publications</h2>
 <h3 class="pub-h3">Journal Articles</h3>
   <div class="pub">
-    <div class="pub-left"><span class="badge">EJOR</span></div>
+    <div class="pub-left"><span class="badge journal">EJOR</span></div>
     <div class="pub-right">
       <div class="pub-title">A Unified Learning Framework for the Block Relocation Problem: A New Performance Baseline</div>
       <div class="pub-authors">Woo-Jin Shin, Ji-Kang Jung, Sang-Hyun Cho, <span class="me">Inguk Choi</span>, Shunji Tanaka, and Hyun-Jung Kim</div>
@@ -101,7 +110,7 @@ nav_order: 1
     </div>
   </div>
   <div class="pub">
-    <div class="pub-left"><span class="badge">TR-C</span></div>
+    <div class="pub-left"><span class="badge journal">TR-C</span></div>
     <div class="pub-right">
       <div class="pub-title">Learning to Retrieve Containers: A Scale-Diverse Deep Reinforcement Learning Approach for the Container Retrieval Problem</div>
       <div class="pub-authors">Woo-Jin Shin, <span class="me">Inguk Choi</span>, Sang-Hyun Cho, and Hyun-Jung Kim</div>
@@ -110,7 +119,7 @@ nav_order: 1
     </div>
   </div>
   <div class="pub">
-    <div class="pub-left"><span class="badge">IEEE RA-L</span></div>
+    <div class="pub-left"><span class="badge journal">IEEE RA-L</span></div>
     <div class="pub-right">
       <div class="pub-title">A Multi-View Attention-Based Encoder-Decoder Framework for Clustered Traveling Salesman Problem</div>
       <div class="pub-authors">Jimin Park†, <span class="me">Inguk Choi†</span>, and Hyun-Jung Kim</div>
@@ -121,7 +130,7 @@ nav_order: 1
   </div>
 <h3 class="pub-h3">AI/ML Conference Proceedings</h3>
   <div class="pub">
-    <div class="pub-left"><span class="badge">NeurIPS 2026</span></div>
+    <div class="pub-left"><span class="badge conf">NeurIPS 2026</span></div>
     <div class="pub-right">
       <div class="pub-title">Towards a Unified Model for Flexible Job Shop Scheduling with Diverse Constraints</div>
       <div class="pub-authors"><span class="me">Inguk Choi</span>, Woo-Jin Shin, Sang-Hyun Cho, and Hyun-Jung Kim</div>
@@ -130,7 +139,7 @@ nav_order: 1
     </div>
   </div>
   <div class="pub">
-    <div class="pub-left"><span class="badge">NeurIPS 2026</span></div>
+    <div class="pub-left"><span class="badge conf">NeurIPS 2026</span></div>
     <div class="pub-right">
       <div class="pub-title">SchedDiff: Diffusion-Based Priority Refinement for Job Shop Scheduling</div>
       <div class="pub-authors">Dong-Yoon Oh, Sang-Hyun Cho, <span class="me">Inguk Choi</span>, and Hyun-Jung Kim</div>
@@ -139,7 +148,7 @@ nav_order: 1
     </div>
   </div>
   <div class="pub">
-    <div class="pub-left"><span class="badge">IJCAI 2026</span></div>
+    <div class="pub-left"><span class="badge conf">IJCAI 2026</span></div>
     <div class="pub-right">
       <div class="pub-title">Preference-Guided Multi-Policy Optimization for Flexible Job Shop Scheduling</div>
       <div class="pub-authors"><span class="me">Inguk Choi</span>, Woo-Jin Shin, Sang-Hyun Cho, and Hyun-Jung Kim</div>
@@ -148,7 +157,7 @@ nav_order: 1
     </div>
   </div>
   <div class="pub">
-    <div class="pub-left"><span class="badge">NeurIPS 2025</span></div>
+    <div class="pub-left"><span class="badge conf">NeurIPS 2025</span></div>
     <div class="pub-right">
       <div class="pub-title">Towards Generalizable Multi-Policy Optimization with Self-Evolution for Job Scheduling</div>
       <div class="pub-authors"><span class="me">Inguk Choi</span>, Woo-Jin Shin, Sang-Hyun Cho, and Hyun-Jung Kim</div>
@@ -159,7 +168,7 @@ nav_order: 1
 <h2 class="pub-h2">Conference Presentations</h2>
 <h3 class="pub-h3">International</h3>
   <div class="pub">
-    <div class="pub-left"><span class="badge">SPS 2027</span></div>
+    <div class="pub-left"><span class="badge talk">SPS 2027</span></div>
     <div class="pub-right">
       <div class="pub-title">Deep Reinforcement Learning for Multi-Objective Flexible Job Shop Scheduling Considering AGV Charging</div>
       <div class="pub-authors">Seungkyu Yoon, <span class="me">Inguk Choi</span>, and Hyun-Jung Kim</div>
@@ -168,7 +177,7 @@ nav_order: 1
     </div>
   </div>
   <div class="pub">
-    <div class="pub-left"><span class="badge">APIEMS 2026</span></div>
+    <div class="pub-left"><span class="badge talk">APIEMS 2026</span></div>
     <div class="pub-right">
       <div class="pub-title">A Generalizable DRL Scheduler for the Job Shop Scheduling Problem with AGVs</div>
       <div class="pub-authors">Sihyun Lee, <span class="me">Inguk Choi</span>, and Hyun-Jung Kim</div>
@@ -176,7 +185,7 @@ nav_order: 1
     </div>
   </div>
   <div class="pub">
-    <div class="pub-left"><span class="badge">WSC 2026</span></div>
+    <div class="pub-left"><span class="badge talk">WSC 2026</span></div>
     <div class="pub-right">
       <div class="pub-title">RAG-enhanced Query Disambiguation in Spreadsheet-based Semiconductor Supply Chain Management</div>
       <div class="pub-authors">Jimin Park, <span class="me">Inguk Choi</span>, Sanghyun Joo, Yongjae Kim, G. Oh, Y. Song, and Hyun-Jung Kim</div>
@@ -185,7 +194,7 @@ nav_order: 1
     </div>
   </div>
   <div class="pub">
-    <div class="pub-left"><span class="badge">CASE 2026</span></div>
+    <div class="pub-left"><span class="badge talk">CASE 2026</span></div>
     <div class="pub-right">
       <div class="pub-title">Real-Time Robotic Assembly Cell Scheduling via Generalizable Multi-Agent Reinforcement Learning</div>
       <div class="pub-authors">Dong-Ha Lee, <span class="me">Inguk Choi</span>, Woo-Jin Shin, Yiquan Lu, and Hyun-Jung Kim</div>
@@ -194,7 +203,7 @@ nav_order: 1
     </div>
   </div>
   <div class="pub">
-    <div class="pub-left"><span class="badge">WSC 2025</span></div>
+    <div class="pub-left"><span class="badge talk">WSC 2025</span></div>
     <div class="pub-right">
       <div class="pub-title">Learning-based Scheduling for Stochastic Job Shop Scheduling with Mobile Robots</div>
       <div class="pub-authors">Woo-Jin Shin, Dong-Yoon Oh, <span class="me">Inguk Choi</span>, M. Wiktorsson, E. Florest-Garcia, Y. Jeong, and Hyun-Jung Kim</div>
@@ -203,7 +212,7 @@ nav_order: 1
     </div>
   </div>
   <div class="pub">
-    <div class="pub-left"><span class="badge">WSC 2025</span></div>
+    <div class="pub-left"><span class="badge talk">WSC 2025</span></div>
     <div class="pub-right">
       <div class="pub-title">An Empirical Study on the Assessment of Demand Forecasting Reliability for Fabless Semiconductor Companies</div>
       <div class="pub-authors"><span class="me">Inguk Choi</span>, Seon-Young Hwang, Jeongsun Ahn, Jehun Lee, Sanghyun Joo, K. Kim, H. Lee, Y. Song, and Hyun-Jung Kim</div>
@@ -212,7 +221,7 @@ nav_order: 1
     </div>
   </div>
   <div class="pub">
-    <div class="pub-left"><span class="badge">CASE 2025</span></div>
+    <div class="pub-left"><span class="badge talk">CASE 2025</span></div>
     <div class="pub-right">
       <div class="pub-title">Adaptive Self-Supervised Learning for Solving Flow Shop Scheduling Problems</div>
       <div class="pub-authors"><span class="me">Inguk Choi</span> and Hyun-Jung Kim</div>
@@ -221,7 +230,7 @@ nav_order: 1
   </div>
 <h3 class="pub-h3">Domestic</h3>
   <div class="pub">
-    <div class="pub-left"><span class="badge">KIIE 2026</span></div>
+    <div class="pub-left"><span class="badge domestic">KIIE 2026</span></div>
     <div class="pub-right">
       <div class="pub-title">A Unified Model for Flexible Job Shop Scheduling with Diverse Constraints</div>
       <div class="pub-authors"><span class="me">Inguk Choi</span>, Woo-Jin Shin, Sang-Hyun Cho, and Hyun-Jung Kim</div>
@@ -229,7 +238,7 @@ nav_order: 1
     </div>
   </div>
   <div class="pub">
-    <div class="pub-left"><span class="badge">KIIE 2026</span></div>
+    <div class="pub-left"><span class="badge domestic">KIIE 2026</span></div>
     <div class="pub-right">
       <div class="pub-title">Graph Reinforcement Learning-based Integrated Scheduling for OLED TFT Array Manufacturing</div>
       <div class="pub-authors">Sang-Hyun Cho, Sohyun Jeong, <span class="me">Inguk Choi</span>, B.-Y. Choi, B. Han, and Hyun-Jung Kim</div>
@@ -238,7 +247,7 @@ nav_order: 1
     </div>
   </div>
   <div class="pub">
-    <div class="pub-left"><span class="badge">KIIE 2026</span></div>
+    <div class="pub-left"><span class="badge domestic">KIIE 2026</span></div>
     <div class="pub-right">
       <div class="pub-title">Natural Language-based Modification of Semiconductor Supply Management Spreadsheets using Retrieval-Augmented Generation</div>
       <div class="pub-authors">Jimin Park, <span class="me">I. Choi</span>, Sanghyun Joo, Yongjae Kim, G. Oh, Y. Song, and Hyun-Jung Kim</div>
@@ -247,7 +256,7 @@ nav_order: 1
     </div>
   </div>
   <div class="pub">
-    <div class="pub-left"><span class="badge">KIIE 2026</span></div>
+    <div class="pub-left"><span class="badge domestic">KIIE 2026</span></div>
     <div class="pub-right">
       <div class="pub-title">A Learning Framework for the Container Relocation Problem in Container Yards</div>
       <div class="pub-authors">Woo-Jin Shin, Ji-Kwang Jung, Sang-Hyun Cho, <span class="me">Inguk Choi</span>, S. Tanaka, and Hyun-Jung Kim</div>
@@ -255,7 +264,7 @@ nav_order: 1
     </div>
   </div>
   <div class="pub">
-    <div class="pub-left"><span class="badge">KIIE 2026</span></div>
+    <div class="pub-left"><span class="badge domestic">KIIE 2026</span></div>
     <div class="pub-right">
       <div class="pub-title">Learning-Based UAV Path Planning for Clustered Reconnaissance Targets</div>
       <div class="pub-authors">Woo-Jin Shin, <span class="me">I. Choi</span>, J.-Y. Shin, and Hyun-Jung Kim</div>
@@ -263,7 +272,7 @@ nav_order: 1
     </div>
   </div>
   <div class="pub">
-    <div class="pub-left"><span class="badge">KIIE 2025</span></div>
+    <div class="pub-left"><span class="badge domestic">KIIE 2025</span></div>
     <div class="pub-right">
       <div class="pub-title">A Self-Imitation Learning Framework for Neural Dispatching Rule Optimization</div>
       <div class="pub-authors"><span class="me">Inguk Choi</span> and Hyun-Jung Kim</div>
@@ -271,7 +280,7 @@ nav_order: 1
     </div>
   </div>
   <div class="pub">
-    <div class="pub-left"><span class="badge">KIIE 2025</span></div>
+    <div class="pub-left"><span class="badge domestic">KIIE 2025</span></div>
     <div class="pub-right">
       <div class="pub-title">Multi-objective Scheduling for Photo Process Using Reinforcement Learning</div>
       <div class="pub-authors">Sang-Hyun Cho, Sohyun Jeong, <span class="me">Inguk Choi</span>, B. Choi, B. Han, and Hyun-Jung Kim</div>
@@ -280,7 +289,7 @@ nav_order: 1
     </div>
   </div>
   <div class="pub">
-    <div class="pub-left"><span class="badge">KIIE 2024</span></div>
+    <div class="pub-left"><span class="badge domestic">KIIE 2024</span></div>
     <div class="pub-right">
       <div class="pub-title">Deep Reinforcement Learning-based Encoder-Decoder Framework for The Clustered Traveling Salesman Problem</div>
       <div class="pub-authors">Jimin Park†, <span class="me">Inguk Choi†</span>, Sang-Hyun Cho, and Hyun-Jung Kim</div>
