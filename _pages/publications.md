@@ -96,7 +96,7 @@ nav_order: 1
     <div class="pub-right">
       <div class="pub-title">A Unified Learning Framework for the Block Relocation Problem: A New Performance Baseline</div>
       <div class="pub-authors">Woo-Jin Shin, Ji-Kang Jung, Sang-Hyun Cho, <span class="me">Inguk Choi</span>, Shunji Tanaka, and Hyun-Jung Kim</div>
-      <div class="pub-venue">European Journal of Operational Research (EJOR), 2026. (SCIE, Q1)</div>
+      <div class="pub-venue">European Journal of Operational Research (EJOR), vol. 337, pp. 1984-1998, 2027. (SCIE, Q1)</div>
       <div class="pub-links"><a class="pub-btn" href="https://www.sciencedirect.com/science/article/pii/S0377221726007551" target="_blank">Paper</a></div>
     </div>
   </div>
