@@ -71,6 +71,13 @@ nav_order: 1
     </div>
   </div>
   <div class="pub">
+    <div class="pub-left"><span class="badge review prep">In Preparation</span></div>
+    <div class="pub-right">
+      <div class="pub-title">Learning-based UAV Path Planning for Clustered Reconnaissance Targets</div>
+      <div class="pub-authors"><span class="me">Inguk Choi</span>, Woo-Jin Shin, and Hyun-Jung Kim</div>
+    </div>
+  </div>
+  <div class="pub">
     <div class="pub-left"><span class="badge review">Under Review</span></div>
     <div class="pub-right">
       <div class="pub-title">Learning Fast and Parallel Dispatching for Flexible Job Shop Scheduling</div>
